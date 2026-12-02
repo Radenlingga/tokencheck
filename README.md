@@ -165,9 +165,30 @@ known exactly.
 
 ## Screenshots
 
-See [docs/sample-output.md](docs/sample-output.md) for a description of
-the web result cards and the full terminal output of two real checks
-(an established token and a token less than an hour old).
+![Terminal check of JUP, an established token](docs/images/terminal-jup-established.png)
+
+*The command line checking Jupiter (JUP), a token that has traded for
+about 2.8 years: verdict "Looks established", including the on-chain
+authority checks — nobody can print more JUP, and nobody can freeze it
+in a wallet. Real output of a live check on 2 Dec 2026.*
+
+![Terminal check of FAILCoin, a token less than an hour old](docs/images/terminal-failcoin-very-risky.png)
+
+*The same check on FAILCoin, a token whose first pool was less than an
+hour old: verdict "Very risky" — thin liquidity, and the money
+concentrated in a single pool (the 155% share is the API's lagging
+token-level total against its own top pool on a minutes-old token,
+shown as computed; see the note in docs/sample-output.md). Real output
+of a live check on 2 Dec 2026.*
+
+![Web app result card for JUP](docs/images/web-card-jup.png)
+
+*The result card the web app (`python run.py serve`) shows for the
+same JUP check: the verdict banner, the plain-language reasons with
+the two on-chain findings, and the numbers grid behind the verdict.*
+
+See [docs/sample-output.md](docs/sample-output.md) for the full text of
+these outputs and a description of the web result cards.
 
 ## Project layout
 
