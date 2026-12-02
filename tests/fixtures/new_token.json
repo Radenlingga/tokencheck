@@ -1,0 +1,19 @@
+{
+ "data": {
+  "id": "solana_93DZJuTXeNvUcyBDm14PqsTwHRQ45mkeTbaSwEZXzMNJ",
+  "type": "token",
+  "attributes": {
+   "address": "93DZJuTXeNvUcyBDm14PqsTwHRQ45mkeTbaSwEZXzMNJ",
+   "name": "FAILCoin",
+   "symbol": "FAIL",
+   "decimals": 6,
+   "price_usd": "0.00006413396611",
+   "fdv_usd": null,
+   "market_cap_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "total_reserve_in_usd": null
+  }
+ }
+}

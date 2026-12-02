@@ -1,0 +1,115 @@
+{
+ "data": [
+  {
+   "id": "solana_8n1neJ4EiF4WMXbzJSuGyfWDBGn3fpsC5kpBfzS9qiRt",
+   "type": "pool",
+   "attributes": {
+    "address": "8n1neJ4EiF4WMXbzJSuGyfWDBGn3fpsC5kpBfzS9qiRt",
+    "name": "FAIL / SOL",
+    "pool_created_at": "2026-12-02T15:23:44Z",
+    "reserve_in_usd": "0.0",
+    "volume_usd": {
+     "m5": "0.0358368331",
+     "m15": "0.0358368331",
+     "m30": "0.0358368331",
+     "h1": "0.0358368331",
+     "h6": "0.0358368331",
+     "h24": "0.0358368331"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 1,
+      "sells": 0,
+      "buyers": 1,
+      "sellers": 0,
+      "unique_traders": 1
+     },
+     "m15": {
+      "buys": 1,
+      "sells": 0,
+      "buyers": 1,
+      "sellers": 0,
+      "unique_traders": 1
+     },
+     "m30": {
+      "buys": 1,
+      "sells": 0,
+      "buyers": 1,
+      "sellers": 0,
+      "unique_traders": 1
+     },
+     "h1": {
+      "buys": 1,
+      "sells": 0,
+      "buyers": 1,
+      "sellers": 0,
+      "unique_traders": 1
+     },
+     "h6": {
+      "buys": 1,
+      "sells": 0,
+      "buyers": 1,
+      "sellers": 0,
+      "unique_traders": 1
+     },
+     "h24": {
+      "buys": 1,
+      "sells": 0,
+      "buyers": 1,
+      "sellers": 0,
+      "unique_traders": 1
+     }
+    }
+   },
+   "relationships": {
+    "base_token": {
+     "data": {
+      "id": "solana_93DZJuTXeNvUcyBDm14PqsTwHRQ45mkeTbaSwEZXzMNJ",
+      "type": "token"
+     }
+    },
+    "quote_token": {
+     "data": {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token"
+     }
+    },
+    "dex": {
+     "data": {
+      "id": "meteora-dbc",
+      "type": "dex"
+     }
+    }
+   }
+  }
+ ],
+ "included": [
+  {
+   "id": "meteora-dbc",
+   "type": "dex",
+   "attributes": {
+    "name": "Meteora DBC"
+   }
+  },
+  {
+   "id": "solana_93DZJuTXeNvUcyBDm14PqsTwHRQ45mkeTbaSwEZXzMNJ",
+   "type": "token",
+   "attributes": {
+    "address": "93DZJuTXeNvUcyBDm14PqsTwHRQ45mkeTbaSwEZXzMNJ",
+    "name": "FAILCoin",
+    "symbol": "FAIL",
+    "decimals": 6
+   }
+  },
+  {
+   "id": "solana_So11111111111111111111111111111111111111112",
+   "type": "token",
+   "attributes": {
+    "address": "So11111111111111111111111111111111111111112",
+    "name": "Wrapped SOL",
+    "symbol": "SOL",
+    "decimals": 9
+   }
+  }
+ ]
+}
